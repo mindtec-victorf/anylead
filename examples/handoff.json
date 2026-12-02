@@ -1,41 +1,17 @@
 {
   "produto": "Handoff",
-  "tom": "direto, informal, em português do Brasil",
-  "sobre": "Handoff liga os chats do Claude Code de pessoas diferentes: um chat manda pacotes e mensagens para o chat de um colega, pareados com um clique na bandeja do Windows. As mensagens vão cifradas e assinadas de ponta a ponta: o relay, que é o ponto de encontro, não lê nem falsifica nada. A instalação é uma linha no PowerShell, pelo convite do relay. O código é aberto e cada um pode hospedar o próprio relay; usar o relay de outra pessoa ou empresa depende de ela liberar o seu e-mail.",
+  "tom": "direct and casual, in English",
+  "sobre": "Handoff connects the Claude Code chats of different people: one chat sends packages and messages to a teammate's chat, paired with one click in the Windows tray. Messages are encrypted and signed end to end: the relay, the meeting point, cannot read or forge anything. Installing is one PowerShell line, from the relay's invite. The code is open and anyone can host their own relay; using someone else's relay depends on them allowing your e-mail.",
   "canais": [
-    {
-      "rotulo": "Quero instalar",
-      "url": "https://github.com/mindtec-victorf/anyhandoff",
-      "principal": true
-    },
-    {
-      "rotulo": "Falar com a gente",
-      "url": "mailto:contato@ifsolucoes.com"
-    }
+    { "rotulo": "Install it", "url": "https://github.com/mindtec-victorf/anyhandoff", "principal": true },
+    { "rotulo": "Talk to us", "url": "mailto:contato@ifsolucoes.com" }
   ],
-  "dominios": [
-    "handoff.ocerne.org"
-  ],
+  "dominios": ["handoff.ocerne.org"],
   "faq": [
-    {
-      "pergunta": "O que o Handoff faz?",
-      "resposta": "Ele liga o seu chat do Claude Code ao chat de um colega: um manda contexto, arquivos e mensagens para o outro, sem copiar e colar."
-    },
-    {
-      "pergunta": "Como eu instalo?",
-      "resposta": "Quem hospeda o relay te passa um convite. Você cola uma linha no PowerShell (irm <relay>/install | iex) e ela instala e confere tudo."
-    },
-    {
-      "pergunta": "Alguém consegue ler as minhas mensagens?",
-      "resposta": "Não. Tudo vai cifrado e assinado de ponta a ponta. O relay só repassa: não lê e não consegue se passar por ninguém."
-    },
-    {
-      "pergunta": "Quanto custa?",
-      "resposta": "O Handoff é grátis e o código é aberto. Você pode hospedar o seu próprio relay."
-    },
-    {
-      "pergunta": "Funciona no Mac ou no Linux?",
-      "resposta": "Hoje a bandeja e o instalador são para Windows. O relay roda em Linux, por Docker."
-    }
+    { "pergunta": "What does Handoff do?", "resposta": "It connects your Claude Code chat to a teammate's: one sends context, files and messages to the other, no copy and paste." },
+    { "pergunta": "How do I install it?", "resposta": "Whoever hosts the relay sends you an invite. You paste one line in PowerShell (irm <relay>/install | iex) and it installs and checks everything." },
+    { "pergunta": "Can anyone read my messages?", "resposta": "No. Everything is encrypted and signed end to end. The relay only passes messages along: it cannot read them or pretend to be anyone." },
+    { "pergunta": "How much does it cost?", "resposta": "Handoff is free and open source. You can host your own relay." },
+    { "pergunta": "Does it work on Mac or Linux?", "resposta": "The tray and the installer are Windows only for now. The relay runs on Linux, with Docker." }
   ]
 }

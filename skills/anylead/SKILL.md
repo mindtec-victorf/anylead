@@ -29,12 +29,12 @@ The `site.json` file (full example: `examples/handoff.json` in the AnyLead repo)
 
 ```json
 {
-  "produto": "AMMO Burger",
-  "tom": "direto e cordial, em português do Brasil",
+  "produto": "Corner Burger",
+  "tom": "direct and friendly, in English",
   "sobre": "What it is, for whom, how it works, where and when, prices and terms that may be said.",
-  "faq": [{ "pergunta": "Vocês entregam no meu bairro?", "resposta": "..." }],
-  "canais": [{ "rotulo": "Pedir no WhatsApp", "url": "https://wa.me/55...", "principal": true }],
-  "dominios": ["ammoburger.com.br", "www.ammoburger.com.br"]
+  "faq": [{ "pergunta": "Do you deliver to my area?", "resposta": "..." }],
+  "canais": [{ "rotulo": "Order on WhatsApp", "url": "https://wa.me/1...", "principal": true }],
+  "dominios": ["cornerburger.com", "www.cornerburger.com"]
 }
 ```
 
