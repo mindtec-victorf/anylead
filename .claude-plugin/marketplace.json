@@ -1,0 +1,8 @@
+{
+  "name": "anylead",
+  "owner": { "name": "AnyLead contributors" },
+  "plugins": [
+    { "name": "anylead", "source": "./", "description": "Put the AnyLead chat on a landing page." }
+  ],
+  "metadata": { "description": "AnyLead — the conversion chat for landing pages, set up by an agent." }
+}

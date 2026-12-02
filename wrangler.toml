@@ -1,0 +1,13 @@
+name = "anylead"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[[rules]]
+type = "Text"
+globs = ["**/widget/*.js", "**/*.sql"]
+fallthrough = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "anylead"
+database_id = "<preencha com o id de: npx wrangler d1 create anylead>"

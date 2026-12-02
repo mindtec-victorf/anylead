@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AnyLead">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#frame)"/>
+  <path d="M34 8 H94 C108.4 8 120 19.6 120 34 V58 H8 V34 C8 19.6 19.6 8 34 8 Z" fill="url(#shine)"/>
+  <path d="M38 48 H78 C86.8 48 94 55.2 94 64 V78 C94 86.8 86.8 94 78 94 H48 L30 106 L33 92.5 C27.6 90.4 24 85 24 78 V64 C24 55.2 31.2 48 40 48 Z" fill="#FFFFFF" fill-opacity="0.94"/>
+  <circle cx="44" cy="71" r="5" fill="#4F46E5" fill-opacity="0.55"/>
+  <circle cx="59" cy="71" r="5" fill="#4F46E5" fill-opacity="0.75"/>
+  <circle cx="74" cy="71" r="5" fill="#4F46E5"/>
+  <circle cx="92" cy="36" r="17" fill="#FFFFFF"/>
+  <path d="M85 43 L99 29 M89 29 H99 V39" fill="none" stroke="#0891B2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
