@@ -4,6 +4,6 @@
   "version": "0.1.0",
   "author": { "name": "AnyLead contributors" },
   "repository": "https://github.com/mindtec-victorf/anylead",
-  "license": "PolyForm-Shield-1.0.0",
+  "license": "AGPL-3.0-only",
   "keywords": ["anylead", "landing page", "chat", "conversion", "faq"]
 }

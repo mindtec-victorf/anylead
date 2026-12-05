@@ -2,7 +2,7 @@
   "name": "anylead",
   "version": "0.1.0",
   "description": "Chat de IA curto no topo da landing page, com orçamento por visitante, que termina num canal de venda.",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "engines": { "node": ">=22.13" },
   "scripts": {

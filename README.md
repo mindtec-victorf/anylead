@@ -5,7 +5,7 @@
 <p align="center"><b>A short AI chat at the bottom of your hero that answers the visitor's doubts and hands them to your sales channel.</b></p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Shield%201.0-6366F1" alt="License: PolyForm Shield 1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-6366F1" alt="License: AGPL-3.0"></a>
   <img src="https://img.shields.io/badge/node-%E2%89%A522.13-06B6D4" alt="Node 22.13 or newer">
   <img src="https://img.shields.io/badge/dependencies-0-4F46E5" alt="Zero dependencies">
   <img src="https://img.shields.io/badge/runs%20on-Node%20%7C%20Docker%20%7C%20Workers-0891B2" alt="Runs on Node, Docker or Cloudflare Workers">
@@ -78,4 +78,10 @@ npm test
 
 ## License
 
-[PolyForm Shield 1.0.0](LICENSE): use it, change it, run it on your site and your clients' sites; don't sell it as a competing product.
+The code is licensed under the [AGPL-3.0](LICENSE): anyone may use, study, change and redistribute it.
+
+Anyone who offers the software as a network service, changed or not, must publish the source code of their changes under the AGPL.
+
+A commercial license is available for companies that cannot use the AGPL or want other terms. To ask for one, open an issue in this repository titled "Commercial license".
+
+Opening a pull request means you accept the [CLA](CLA.md).
